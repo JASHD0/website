@@ -216,45 +216,6 @@
             user-select: none;
         }
 
-        /* Double-ruled metadata bar */
-        .masthead-bar {
-            border-top: 1.5px solid var(--text-primary);
-            border-bottom: 1.5px solid var(--text-primary);
-            padding: 0.75rem 0.5rem;
-            margin: 1.2rem 0 1.5rem 0;
-            display: flex;
-            justify-content: center;
-            gap: 1.5rem;
-            align-items: center;
-            font-family: var(--font-sub);
-            font-size: clamp(0.72rem, 2.2vw, 0.85rem);
-            font-weight: bold;
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-        }
-
-        .bar-item {
-            white-space: nowrap;
-        }
-
-        .bar-item a {
-            color: inherit;
-            text-decoration: none;
-            border-bottom: 1px dashed transparent;
-            transition: color 0.3s ease, border-bottom-color 0.3s ease;
-        }
-
-        .bar-item a:hover {
-            color: var(--accent);
-            border-bottom-color: var(--text-primary);
-        }
-
-        .bar-dot {
-            color: var(--text-tertiary);
-            font-weight: normal;
-            user-select: none;
-        }
-
         /* Pronunciation Badge */
         .pronunciation-badge {
             display: flex;
@@ -567,15 +528,6 @@
                 margin-top: 1.8rem; /* Adjusted for clean top spacing */
             }
 
-            .masthead-bar {
-                flex-direction: row;
-                justify-content: center;
-                align-items: center;
-                padding: 0.65rem 0.2rem;
-                font-size: clamp(0.68rem, 2.2vw, 0.85rem);
-                gap: 0.6rem;
-            }
-
             .org-name {
                 font-size: 0.95rem;
             }
@@ -645,14 +597,6 @@
             </a>
 
             <h1 class="masthead-title">jason dobuler</h1>
-            
-            <div class="masthead-bar">
-                <div class="bar-item">UF Law &rsquo;28</div>
-                <div class="bar-dot">•</div>
-                <div class="bar-item">
-                    <a href="https://www.linkedin.com/in/jasondob/" target="_blank" rel="noopener noreferrer" title="Connect on LinkedIn">LinkedIn</a>
-                </div>
-            </div>
             
             <!-- Pronunciation Badge -->
             <div class="pronunciation-badge">
