@@ -237,14 +237,28 @@
             white-space: nowrap;
         }
 
-        .bar-item a {
+        .bar-item a,
+        .bar-reveal {
             color: inherit;
             text-decoration: none;
             border-bottom: 1px dashed transparent;
             transition: color 0.3s ease, border-bottom-color 0.3s ease;
         }
 
-        .bar-item a:hover {
+        .bar-reveal {
+            background: none;
+            border-top: none;
+            border-left: none;
+            border-right: none;
+            padding: 0;
+            font: inherit;
+            letter-spacing: inherit;
+            text-transform: inherit;
+            cursor: pointer;
+        }
+
+        .bar-item a:hover,
+        .bar-reveal:hover {
             color: var(--accent);
             border-bottom-color: var(--text-primary);
         }
@@ -647,12 +661,12 @@
             <h1 class="masthead-title">jason dobuler</h1>
             
             <div class="masthead-bar">
-                <div class="bar-item">UF Law &rsquo;28</div>
-                <div class="bar-dot">•</div>
-                <div class="bar-item">Gainesville, FL</div>
+                <div class="bar-item">
+                    <button type="button" class="bar-reveal" data-contact="email" title="Click to reveal email">Email</button>
+                </div>
                 <div class="bar-dot">•</div>
                 <div class="bar-item">
-                    <a href="https://www.linkedin.com/in/jasondob/" target="_blank" rel="noopener noreferrer" title="Connect on LinkedIn">LinkedIn</a>
+                    <button type="button" class="bar-reveal" data-contact="phone" title="Click to reveal phone">Phone</button>
                 </div>
             </div>
             
@@ -955,6 +969,32 @@
         // 6. Prevent theme/color transition animations during initial page layout
         window.addEventListener('load', () => {
             document.body.classList.remove('no-transition');
+        });
+
+        // 7. Click-to-reveal contact info (keeps raw email/phone out of static HTML)
+        const contactParts = {
+            email: ['moc.', 'relubod', '@nosaj'],
+            phone: ['0374', '.676.', '165']
+        };
+
+        document.querySelectorAll('.bar-reveal').forEach((btn) => {
+            btn.addEventListener('click', () => {
+                const type = btn.dataset.contact;
+                const parts = contactParts[type];
+                if (!parts) return;
+
+                const value = parts.join('').split('').reverse().join('');
+                const link = document.createElement('a');
+                link.textContent = value;
+                if (type === 'email') {
+                    link.href = `mailto:${value}`;
+                    link.title = `Click to email ${value}`;
+                } else {
+                    link.href = `tel:${value.replace(/\D/g, '')}`;
+                    link.title = `Click to call ${value}`;
+                }
+                btn.replaceWith(link);
+            });
         });
     </script>
 </body>
