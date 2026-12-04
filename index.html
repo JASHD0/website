@@ -534,12 +534,7 @@
             color: var(--text-tertiary);
         }
 
-        /* Profile Block */
-        .profile-text {
-            font-size: 1.12rem; /* Bumped profile body text size */
-            color: var(--text-secondary);
-            line-height: 1.68;
-        }
+        /* Profile Link */
 
         .profile-link {
             color: inherit;
@@ -550,48 +545,6 @@
 
         .profile-link:hover {
             border-bottom-color: var(--text-primary);
-        }
-
-        /* Grid for Interests */
-        .interests-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-            gap: 1.5rem;
-            margin-top: 1rem;
-        }
-
-        .interest-card {
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
-            padding: 1.5rem;
-            border-radius: 4px;
-            text-align: center;
-            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
-        }
-
-        .interest-card:hover {
-            transform: translateY(-4px);
-            border-color: var(--text-primary);
-            box-shadow: 0 8px 20px rgba(0,0,0,0.02);
-        }
-
-        [data-theme="dark"] .interest-card:hover {
-            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
-        }
-
-        .interest-icon {
-            font-size: 2rem;
-            margin-bottom: 0.75rem;
-            display: inline-block;
-        }
-
-        .interest-title {
-            font-family: var(--font-sub);
-            font-size: 0.85rem;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            color: var(--text-primary);
-            font-weight: bold;
         }
 
         /* Footer */
@@ -732,17 +685,7 @@
             </div>
         </header>
 
-        <!-- 1. Profile section -->
-        <section class="resume-section">
-            <h2 class="section-header">Professional Profile</h2>
-            <p class="profile-text">
-                I am a J.D. candidate at the University of Florida Levin College of Law with a strong foundation in advertising, public relations, and legal research. I am developing a specialized focus in Bankruptcy and Creditors' Rights, backed by federal judicial internship experience, upcoming summer associate practice at a leading regional firm, and work as a research assistant. Feel free to <a href="https://www.linkedin.com/in/jasondob/" target="_blank" class="profile-link">connect with me on LinkedIn</a>.
-            </p>
-        </section>
-
-        <div class="section-divider"></div>
-
-        <!-- 2. Education section -->
+        <!-- Education section -->
         <section class="resume-section">
             <h2 class="section-header">Education</h2>
 
@@ -882,27 +825,6 @@
                     <li><strong>Pathfinder Award Nominee in Communications:</strong> Nominated by school faculty to represent Jupiter High School for the prestigious Palm Beach Post county-wide scholarship.</li>
                     <li><strong>First Place in Screenwriting, Student Showcase of Films:</strong> Won first place in the screenplay category for the screenplay, <em>An Odorless Ordeal</em> (April 2019).</li>
                 </ul>
-            </div>
-        </section>
-
-        <div class="section-divider"></div>
-
-        <!-- 6. Interests section -->
-        <section class="resume-section">
-            <h2 class="section-header">Interests</h2>
-            <div class="interests-grid">
-                <div class="interest-card">
-                    <span class="interest-icon">🎸</span>
-                    <h3 class="interest-title">Guitar</h3>
-                </div>
-                <div class="interest-card">
-                    <span class="interest-icon">✍️</span>
-                    <h3 class="interest-title">Creative Writing</h3>
-                </div>
-                <div class="interest-card">
-                    <span class="interest-icon">📸</span>
-                    <h3 class="interest-title">Photography</h3>
-                </div>
             </div>
         </section>
 
